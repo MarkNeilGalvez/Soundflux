@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "30159303542",
+    "firebase_url": "https://spotifyclone-3be61-default-rtdb.firebaseio.com",
+    "project_id": "spotifyclone-3be61",
+    "storage_bucket": "spotifyclone-3be61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30159303542:android:19c67fce493474ebff8057",
+        "android_client_info": {
+          "package_name": "com.example.simplespotifypro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30159303542-vi5c9ck7hfrtplb091mvb674q4a0vdhe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLp-PozPk8MRsZ5mIU4TTNlWE_KS6-6_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30159303542-vi5c9ck7hfrtplb091mvb674q4a0vdhe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30159303542:android:c5f5b242615caebcff8057",
+        "android_client_info": {
+          "package_name": "com.example.spotify_clone1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30159303542-vi5c9ck7hfrtplb091mvb674q4a0vdhe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLp-PozPk8MRsZ5mIU4TTNlWE_KS6-6_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30159303542-vi5c9ck7hfrtplb091mvb674q4a0vdhe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30159303542:android:0918e11f4512351bff8057",
+        "android_client_info": {
+          "package_name": "com.soundflux"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30159303542-vi5c9ck7hfrtplb091mvb674q4a0vdhe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLp-PozPk8MRsZ5mIU4TTNlWE_KS6-6_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30159303542-vi5c9ck7hfrtplb091mvb674q4a0vdhe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

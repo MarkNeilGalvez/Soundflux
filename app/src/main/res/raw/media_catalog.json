@@ -1,0 +1,146 @@
+{
+  "tracks": [
+    {
+      "id": "song_nwa",
+      "title": "Straight Outta Compton",
+      "artist": "N.W.A",
+      "album": "Straight Outta Compton",
+      "genre": "Hip-Hop",
+      "durationMs": 316000,
+      "audioUrl": "",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FFFF3CAC", "#FF784BA0"],
+      "tags": ["trending", "personal"],
+      "isNewRelease": false
+    },
+    {
+      "id": "song_voltage",
+      "title": "Voltage",
+      "artist": "Seraph & Kaze",
+      "album": "Pulse Theory",
+      "genre": "Electronic",
+      "durationMs": 214000,
+      "audioUrl": "",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FF00FFA3", "#FF14F1FF"],
+      "tags": ["trending", "new_release"],
+      "isNewRelease": true
+    },
+    {
+      "id": "song_ultraviolet",
+      "title": "Ultraviolet",
+      "artist": "HERA",
+      "album": "Spectra",
+      "genre": "Synthwave",
+      "durationMs": 198000,
+      "audioUrl": "",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FFFF3CAC", "#FFFFB86C"],
+      "tags": ["personal"],
+      "isNewRelease": false
+    },
+    {
+      "id": "song_lux_drive",
+      "title": "Lux Drive",
+      "artist": "Noir Signal",
+      "album": "Night Code",
+      "genre": "Future Bass",
+      "durationMs": 226000,
+      "audioUrl": "",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FF2D8CFF", "#FF7B2FF7"],
+      "tags": ["trending", "personal"],
+      "isNewRelease": true
+    },
+    {
+      "id": "song_neon_drift",
+      "title": "Neon Drift",
+      "artist": "LUX SYSTEM",
+      "album": "City Halo",
+      "genre": "Chillwave",
+      "durationMs": 205000,
+      "audioUrl": "",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FF7B2FF7", "#FFFFB86C"],
+      "tags": ["personal"],
+      "isNewRelease": true
+    },
+    {
+      "id": "song_hoobastank_reason",
+      "title": "The Reason",
+      "artist": "Hoobastank",
+      "album": "The Reason",
+      "genre": "Alternative Rock",
+      "durationMs": 232000,
+      "audioUrl": "android.resource://com.soundflux/raw/hoobastank_the_reason",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FF9C27B0", "#FF5C6BC0"],
+      "tags": ["personal", "nostalgia"],
+      "isNewRelease": false
+    },
+    {
+      "id": "song_incubus_drive",
+      "title": "Drive",
+      "artist": "Incubus",
+      "album": "Make Yourself",
+      "genre": "Alternative Rock",
+      "durationMs": 246000,
+      "audioUrl": "android.resource://com.soundflux/raw/incubus_drive",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FF26C6DA", "#FFAB47BC"],
+      "tags": ["personal"],
+      "isNewRelease": false
+    },
+    {
+      "id": "song_michael_pangilinan_pare",
+      "title": "Pare Mahal Mo Raw Ako",
+      "artist": "Michael Pangilinan",
+      "album": "Pare Mahal Mo Raw Ako",
+      "genre": "OPM",
+      "durationMs": 268000,
+      "audioUrl": "android.resource://com.soundflux/raw/michael_pangilinan_pare_mahal_mo_raw_ako",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FFFF7043", "#FFFFA726"],
+      "tags": ["personal"],
+      "isNewRelease": false
+    },
+    {
+      "id": "song_parokya_birdie",
+      "title": "Don't Touch My Birdie",
+      "artist": "Parokya Ni Edgar",
+      "album": "Buruguduystunstugudunstuy",
+      "genre": "OPM Rock",
+      "durationMs": 240000,
+      "audioUrl": "android.resource://com.soundflux/raw/parokya_ni_edgar_dont_touch_my_birdie",
+      "artworkRes": "ic_launcher_foreground",
+      "accentColors": ["#FF29B6F6", "#FFFFC107"],
+      "tags": ["personal", "nostalgia"],
+      "isNewRelease": false
+    }
+  ],
+  "collections": [
+    {
+      "id": "playlist_neon_pulse",
+      "title": "Neon Pulse",
+      "subtitle": "Curated for late nights",
+      "trackIds": ["song_neon_drift", "song_voltage"],
+      "gradient": ["#FF00FFA3", "#FF14F1FF"]
+    },
+    {
+      "id": "playlist_ethereal_drift",
+      "title": "Ethereal Drift",
+      "subtitle": "Deep ambient focus",
+      "trackIds": ["song_ultraviolet", "song_lux_drive"],
+      "gradient": ["#FFFF3CAC", "#FF7B2FF7"]
+    },
+    {
+      "id": "playlist_bass_bloom",
+      "title": "Bass Bloom",
+      "subtitle": "Future bass essentials",
+      "trackIds": ["song_voltage", "song_lux_drive"],
+      "gradient": ["#FFFF7AC7", "#FF7B2FF7"]
+    }
+  ]
+}
+
+
